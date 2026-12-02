@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-
 """
 RepoSign — FeronFae's commit-bound, per-file attestation for Git repositories.
 
