@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-"""REPOSIGN — FeronFae's commit-bound, per-file attestation for Git repositories.
 
-See README.md for the threat model and usage.
+"""
+RepoSign — FeronFae's commit-bound, per-file attestation for Git repositories.
+
+See readme.md for the threat model and usage.
 """
 
 from __future__ import annotations

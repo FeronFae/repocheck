@@ -1,8 +1,8 @@
-# Reposign
+# RepoSign
 
 A tool that signs every git commit in a repository with your Ed25519 key. Anyone with a copy can check that the commit — its files, its author, its message, and its place in history — was signed by your key and hasn't changed since, no matter where the repository is hosted.
 
-Each check covers one commit (your current `HEAD`, or the commit or tag you choose), not the whole commit history.a
+Each check covers one commit (your current `HEAD`, or the commit or tag you choose), not the whole commit history.
 
 <br />
 
