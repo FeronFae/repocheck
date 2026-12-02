@@ -353,4 +353,4 @@ Do not delete your old private-key backup until you have confirmed that the new 
 
 ---
 
-RepoSign is maintained at [FeronFae/repocheck](https://github.com/FeronFae/repocheck).
+RepoSign is maintained at [FeronFae/reposign](https://github.com/FeronFae/reposign).
